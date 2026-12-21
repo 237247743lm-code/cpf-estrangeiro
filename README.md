@@ -1,4 +1,6 @@
-# cpf-estrangeiro
+# 外国人申请巴西 CPF / CPF for Foreigners in Brazil
+
+仓库名：cpf-estrangeiro
 
 外国人自己申请巴西 CPF（个人税号）全流程 skill：境内线上填表+现场确认、合作点、境外领事馆、以及邮件申请实测路线。
 

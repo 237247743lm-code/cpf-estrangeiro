@@ -1,9 +1,11 @@
 ---
 name: cpf-estrangeiro
+中文名: 外国人申请巴西 CPF
+英文名: CPF for Foreigners in Brazil
 description: 外国人自己申请巴西 CPF（个人税号）全流程：境内线上填表+现场确认、合作点、境外领事馆、以及 X 上实测的邮件申请路线。Use when user asks 申请 CPF、帮朋友/家人办 CPF、CPF 流程材料费用，或要生成申请邮件。
 ---
 
-# 外国人申请巴西 CPF
+# 外国人申请巴西 CPF / CPF for Foreigners in Brazil
 
 最后核验：2026-12-20。官方规则以 Receita Federal / gov.br 页面为准；邮件路线为个人实测自述，未经官方确认。
 
